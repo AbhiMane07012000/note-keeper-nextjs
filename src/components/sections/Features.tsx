@@ -41,7 +41,7 @@ export default function Features() {
     return (
         <section
             id="features"
-            className="bg-muted/30 h-screen py-20 sm:py-28 lg:py-24"
+            className="bg-muted/30 h-auto min-h-screen py-20 sm:py-28 lg:py-24"
         >
             <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 

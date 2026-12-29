@@ -6,16 +6,17 @@ import PastelSelection from "@/components/sections/PastelSelection";
 
 const Homepage = () => {
   return (
-    <>
-    <Navbar />
-    <main>
+     <div className="flex min-h-screen flex-col">
+      <Navbar />
+
+      <main className="flex flex-1 flex-col">
         <HeroSection />
         <PastelSelection />
         <Features />
+      </main>
 
-    </main>
-    <Footer />
-    </>
+      <Footer />
+    </div>
   )
 }
 
