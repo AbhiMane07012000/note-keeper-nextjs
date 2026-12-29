@@ -133,7 +133,7 @@ function WorkspacePreview() {
 
 export default function HeroSection() {
   return (
-    <section id="workspace" className="relative overflow-hidden bg-muted/30 h-screen py-16 sm:py-20 lg:py-24">
+    <section id="workspace" className="relative overflow-hidden bg-muted/30 min-h-screen py-20 sm:py-20 lg:py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
 
         {/* Hero Content */}
