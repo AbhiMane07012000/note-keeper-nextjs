@@ -93,8 +93,10 @@ export const metadata: Metadata = {
       },
     ],
   },
-
   manifest: "/site.webmanifest",
+  verification: {
+    google: "Iiqhz8xRV6A80AdIX4A2JSBcqNpfGYDi0DOT9oGri4g",
+  },
 };
 
 export const viewport: Viewport = {
@@ -110,7 +112,7 @@ export default function RootLayout({
   children,
 }: RootLayoutProps) {
   return (
-    <html lang="en" className={cn("font-sans", dmSans.variable, outfitHeading.variable)}>
+    <html lang="en" className={cn("font-sans", poppins.variable, dmSans.variable, outfitHeading.variable)}>
       <body className="min-h-screen flex flex-col font-sans antialiased">
         {children}
       </body>
