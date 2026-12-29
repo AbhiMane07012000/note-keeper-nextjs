@@ -151,7 +151,7 @@ export default function PastelSelection() {
                 >
                     <div>
                         <h2 className="text-lg font-bold tracking-tight text-foreground">
-                            Every stage of a note's life
+                            {`Every stage of a note's life`}
                         </h2>
 
                         <p className="mt-2 text-sm leading-6 text-muted-foreground">
